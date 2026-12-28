@@ -15,6 +15,8 @@ from config.pagination import CustomPagination
 
 from .serializers import userRegistrationSerializer,UserCreateSerializer, UserListSerializer,UserDetailsSerializer,AdminUserListSerializer, AdminUserUpdateSerializer,ChangePasswordSerializer,PackageSerializer,ProductModuleSerializer,PackageModuleSerializer,ClientPackageListSerializer,ClientSubscriptionCreateSerializer, ClientSubscriptionSerializer
 
+#Authenication process
+
 # Create your views here.
 @api_view(['POST'])
 def register_user(request):
