@@ -985,6 +985,7 @@ def create_package(request):
         "message": "Validation failed.",
         "errors": serializer.errors
     }, status=status.HTTP_400_BAD_REQUEST)
+    
 @api_view(['GET'])
 @permission_classes([IsAuthenticated])
 def package_list(request):
