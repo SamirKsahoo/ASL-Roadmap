@@ -139,7 +139,7 @@ def check_crm_access(user):
 #             'data': serializer.data
 #         }, status=status.HTTP_200_OK)
 
-
+#added pagination to crm apis
 
 # Get leads and create lead
 @api_view(['GET', 'POST'])
